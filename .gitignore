@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+lungenv/
+vnev/
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache / temp
+*.h5
+*.ckpt

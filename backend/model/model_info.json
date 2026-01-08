@@ -1,0 +1,18 @@
+{
+    "model": "ResNet50 (transfer learning)",
+    "task": "Binary classification (CT slice-level)",
+    "input_shape": [
+        224,
+        224,
+        3
+    ],
+    "labels": {
+        "0": "normal",
+        "1": "cancer"
+    },
+    "optimizer": "Adam",
+    "loss": "binary_crossentropy",
+    "priority_metric": "recall",
+    "dataset": "Kaggle CT Lung Cancer",
+    "notes": "No patient-wise split; slice-level only"
+}

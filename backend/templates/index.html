@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lung Cancer Risk Assessment</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Lung Cancer Risk Assessment</h1>
+    <p class="subtitle">AI-based CT slice analysis with explainable visualization</p>
+
+    <div class="card">
+
+    <input type="file" id="imageInput" accept="image/*" class="file-input">
+        <label for="imageInput" class="upload-box">
+            <span>Click to upload CT image</span>
+        </label>
+
+        <img id="preview" />
+
+        <div class="buttons">
+            <button onclick="predict()">Predict</button>
+            <button class="secondary" onclick="explain()">Explain (Grad-CAM)</button>
+        </div>
+
+        <div id="loading" class="loading">Processing…</div>
+    </div>
+
+    <div id="result" class="card result-card"></div>
+
+    <div id="gradcam-section" class="card" style="display:none;">
+        <h3>Grad-CAM Explanation</h3>
+        <img id="gradcam-image">
+        <p class="note">
+            Highlighted regions indicate areas influencing the model decision.
+        </p>
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
